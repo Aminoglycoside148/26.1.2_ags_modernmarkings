@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+
+  "ingredient": "ags_modernmarkings:wall_marking_voltage_eu"
+  ,
+    "result": {
+      "count": 1,
+      "id": "ags_modernmarkings:wall_marking_voltage_max"
+    }
+}

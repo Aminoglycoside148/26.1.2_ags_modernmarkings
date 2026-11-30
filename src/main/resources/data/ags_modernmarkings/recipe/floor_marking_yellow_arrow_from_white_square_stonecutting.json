@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+
+  "ingredient": "ags_modernmarkings:floor_marking_white_square"
+  ,
+    "result": {
+      "count": 1,
+      "id": "ags_modernmarkings:floor_marking_yellow_arrow"
+    }
+}

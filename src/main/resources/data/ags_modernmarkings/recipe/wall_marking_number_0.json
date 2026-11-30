@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+
+  "key": {
+    "#" : "#c:dyes/white"
+  },
+  "pattern": [
+    "  #",
+    "  #",
+    "  #"
+  ],
+    "result": {
+      "count": 32,
+      "id": "ags_modernmarkings:wall_marking_number_0"
+    }
+}
